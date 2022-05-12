@@ -1,7 +1,11 @@
 # Concept
 ### Summary
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+Il software calcolatrice è utile per eseguire calcoli di vario tipo
 ### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+I principali strumenti sono:
+1. somma
+2. sottrazione
+3. moltiplicazione
+4. divisione
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+Per eseguire la somma `4+5`, devi premere il tasto **4** poi il tasto **+** poi il tasto **5** ed infine il tasto **=**. Il risultato apparirà nel campo display.
