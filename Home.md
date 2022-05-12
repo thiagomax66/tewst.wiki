@@ -1,4 +1,3 @@
-# Concept
 ### Summary
 Il software calcolatrice è utile per eseguire calcoli di vario tipo
 ### Detailed Overview
