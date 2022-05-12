@@ -9,4 +9,4 @@ Catturare immagini dallo schermo e salvarle o incollarle in un altro programma
 3. salvarla con lo strumento salva
 ### Result
 L'immagine catturata è disponibile
-### Example
+
